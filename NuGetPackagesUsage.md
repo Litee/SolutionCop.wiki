@@ -8,19 +8,21 @@ Consistency, clean code base.
 
 ### How to enable/configure this rule
 
-    <Rules>
-      ...
-      <NuGetPackagesUsage>
-        <Exception>
-          <Project>ProjectIsAllowedToUseSpecificPackage.csproj</Project>
-          <Package>package-id</Package>
-        </Exception>
-        <Exception>
-          <Package>tool-package-id</Package>
-        </Exception>
-        <Exception>
-          <Package>another-tool-package-id</Package>
-        </Exception>
-      </NuGetPackagesUsage>
-      ...
-    </Rules>
+```xml
+<Rules>
+...
+<NuGetPackagesUsage>
+  <Exception>
+    <Project>ProjectIsAllowedNotToReferenceSpecificPackage.csproj</Project>
+    <Package>package-id</Package>
+  </Exception>
+  <Exception>
+    <Package>second-package-id</Package>
+  </Exception>
+  <Exception>
+    <Package>third-package-id</Package>
+  </Exception>
+</NuGetPackagesUsage>
+...
+</Rules>
+```

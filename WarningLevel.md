@@ -6,7 +6,7 @@ Rule checks that all project within solution have specified warning level or hig
 
 It enforces more strict code policy.
 
-### How to enable this rule
+### How to enable/configure this rule
 
     <Rules>
       ...

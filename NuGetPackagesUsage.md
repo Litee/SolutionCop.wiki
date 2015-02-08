@@ -6,7 +6,7 @@ Checks that all packages specified in packages.config are referenced in correspo
 
 Consistency, clean code base.
 
-### How to enable this rule
+### How to enable/configure this rule
 
     <Rules>
       ...

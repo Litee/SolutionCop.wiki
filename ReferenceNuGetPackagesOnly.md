@@ -11,7 +11,7 @@ TODO
 ```xml
 <Rules>
 ...
-<ReferenceNuGetPackagesOnly>
+<ReferenceNuGetPackagesOnly enabled="true">
   <Exception>
     <Project>ProjectToExcludeFromCheck.csproj</Project>
   </Exception>

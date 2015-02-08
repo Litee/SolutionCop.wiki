@@ -8,17 +8,19 @@ It enforces more strict code policy.
 
 ### How to enable/configure this rule
 
-    <Rules>
-      ...
-      <WarningLevel enabled="true">
-        <MinimalValue>4</MinimalValue>
-        <Exception>
-          <Project>ProjectThatIsAllowedToHaveWarningLevel_2.csproj</Project>
-          <MinimalValue>2</MinimalValue>
-        </Exception>
-        <Exception>
-          <Project>AnotherProjectToFullyExcludeFromChecks.csproj</Project>
-        </Exception>
-      </WarningLevel>
-      ...
-    </Rules>
+```xml
+<Rules>
+...
+<WarningLevel>
+  <MinimalValue>4</MinimalValue>
+  <Exception>
+    <Project>ProjectThatIsAllowedToHaveWarningLevel_2.csproj</Project>
+    <MinimalValue>2</MinimalValue>
+  </Exception>
+  <Exception>
+    <Project>AnotherProjectToFullyExcludeFromChecks.csproj</Project>
+  </Exception>
+</WarningLevel>
+...
+</Rules>
+```

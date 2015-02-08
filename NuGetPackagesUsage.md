@@ -1,5 +1,3 @@
-## NuGetPackagesUsage
-
 ### What this rule is about?
 
 Checks that all packages specified in packages.config are referenced in corresponding *.csproj* file. Exceptions can include one or more package name (useful for tool packages that have no binaries to reference) or one or more project name or both (AND logic will be applied).

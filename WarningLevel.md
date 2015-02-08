@@ -1,5 +1,3 @@
-## WarningLevel
-
 ### What this rule is about?
 
 Rule checks that all project within solution have specified warning level or higher. Exceptions are supported (see example below). More details about warning level can be found here: https://msdn.microsoft.com/en-us/library/13b90fz7.aspx

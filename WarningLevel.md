@@ -11,7 +11,7 @@ It enforces more strict code policy.
 ```xml
 <Rules>
 ...
-<WarningLevel>
+<WarningLevel enabled="true">
   <MinimalValue>4</MinimalValue>
   <Exception>
     <Project>ProjectThatIsAllowedToHaveWarningLevel_2.csproj</Project>

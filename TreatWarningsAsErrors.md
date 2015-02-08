@@ -11,7 +11,7 @@ TODO
 ```xml
 <Rules>
 ...
-<TreatWarningsAsErrors enabled="false">
+<TreatWarningsAsErrors enabled="true">
   <AllWarnings />
   <!--You may also define specific warnings-->
   <!--<Warning>0123</Warning>-->

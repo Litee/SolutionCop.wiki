@@ -11,7 +11,7 @@ Consistency, clean code base.
 ```xml
 <Rules>
 ...
-<NuGetPackagesUsage>
+<NuGetPackagesUsage enabled="true">
   <Exception>
     <Project>ProjectIsAllowedNotToReferenceSpecificPackage.csproj</Project>
     <Package>package-id</Package>

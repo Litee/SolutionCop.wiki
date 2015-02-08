@@ -8,15 +8,17 @@ For more details why old approach to NuGet automatic package restore is not reco
 
 ### How to enable/configure this rule
 
-    <Rules>
-      ...
-    <NuGetAutomaticPackagesRestore enabled="true">
-      <Exception>
-        <Project>ProjectToExcludeFromCheck.csproj</Project>
-      </Exception>
-      <Exception>
-        <Project>AnotherProjectToExcludeFromCheck.csproj</Project>
-      </Exception>
-    </NuGetAutomaticPackagesRestore>
-      ...
-    </Rules>
+```xml
+<Rules>
+...
+<NuGetAutomaticPackagesRestore enabled="true">
+  <Exception>
+    <Project>ProjectToExcludeFromCheck.csproj</Project>
+  </Exception>
+  <Exception>
+    <Project>AnotherProjectToExcludeFromCheck.csproj</Project>
+  </Exception>
+</NuGetAutomaticPackagesRestore>
+...
+</Rules>
+```

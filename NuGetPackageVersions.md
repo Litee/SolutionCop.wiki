@@ -21,6 +21,6 @@ Control and consistency.
 </Rules>
 ```
 
-Details about version ranges can be found here: http://docs.nuget.org/create/versioning#Specifying-Version-Ranges-in-.nuspec-Files. It is possible to specify more than one rule separating them by '|'.
+Details about version ranges can be found here: http://docs.nuget.org/create/versioning#Specifying-Version-Ranges-in-.nuspec-Files. It is possible to specify multiple sub-rules separating them by '|' (see *fourth-package-id* example above).
 
 Note that you can use new NuGetPackageUpdatesDetector tool to find gaps in rules: https://github.com/Litee/NuGetPackageUpdatesDetector

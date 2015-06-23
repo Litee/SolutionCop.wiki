@@ -17,7 +17,7 @@ TODO
     <Project>ProjectToExcludeFromCheck.csproj</Project>
   </Exception>
   <Exception>
-    <!-- Any non-NuGet references to files with this name will be ignored -->
+    <!-- Any non-NuGet references to specific file will be ignored -->
     <File>MySpecial.dll</File>
   </Exception>
   <Exception>

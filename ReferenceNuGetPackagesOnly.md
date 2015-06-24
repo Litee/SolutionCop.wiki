@@ -18,12 +18,12 @@ TODO
   </Exception>
   <Exception>
     <!-- Any non-NuGet references to specific file will be ignored -->
-    <File>MySpecial.dll</File>
+    <Assembly>MySpecial.dll</Assembly>
   </Exception>
   <Exception>
     <!-- Only non-NuGet reference to specific file within specific project will be ignored -->
     <Project>ProjectToExcludeFromCheck.csproj</Project>
-    <File>MySpecial.dll</File>
+    <Assembly>MySpecial.dll</Assembly>
   </Exception>
 </ReferenceNuGetPackagesOnly>
 ...
